@@ -1,0 +1,39 @@
+{
+	"name": "Dusk",
+	"description": "A starter theme. Make it yours.",
+	"authors": [
+		{ "name": "Your Name", "id": "0" }
+	],
+	"semanticColors": {
+		"BACKGROUND_BASE_LOW": ["#211c2e"],
+		"BACKGROUND_BASE_LOWER": ["#1c1827"],
+		"BACKGROUND_BASE_LOWEST": ["#16131f"],
+		"BACKGROUND_SURFACE_HIGH": ["#2a2439"],
+		"BACKGROUND_SURFACE_HIGHEST": ["#2f2941"],
+		"CARD_MUTED_BG": ["#2a2439"],
+		"CHANNEL_BACKGROUND_DEFAULT": ["#1c1827"],
+		"EMBED_BACKGROUND": ["#241f33"],
+		"INPUT_BACKGROUND_DEFAULT": ["#1c1827"],
+		"MOBILE_ACTIONSHEET_BACKGROUND": ["#211c2e"],
+		"MOBILE_ACTIONSHEET_GRADIENT_BACKGROUND_DEFAULT": ["#241f33"],
+		"MOBILE_ALERT_BACKGROUND_DEFAULT": ["#241f33"],
+		"MOBILE_CHATINPUT_BACKGROUND_ACTIVE": ["#2f2941"],
+		"MOBILE_CHATINPUT_BACKGROUND_DEFAULT": ["#2a2439"],
+		"MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT": ["#211c2e"],
+		"MOBILE_TEXT_HEADING_PRIMARY": ["#ffffff"],
+		"PANEL_BG": ["#1c1827"],
+		"STANDALONE_CHANNEL_CONTENT_BACKGROUND": ["#1c1827"],
+		"TABLEROW_BACKGROUND_DEFAULT": ["#2a2439"],
+		"TEXT_DEFAULT": ["#ddd5f3"],
+		"TEXT_LINK": ["#9cc4ff"],
+		"TEXT_MUTED": ["#9a90b5"],
+		"TEXT_STRONG": ["#f1ecff"],
+		"TEXT_SUBTLE": ["#b3a9cc"]
+	},
+	"rawColors": {
+		"BLURPLE_50": "#8b5cf6",
+		"NEUTRAL_43": "#870170",
+		"NEUTRAL_79": "#3c093c"
+	},
+	"spec": 2
+}
