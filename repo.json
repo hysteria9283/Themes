@@ -1,0 +1,29 @@
+{
+  "name": "My Fonts",
+  "channels": {
+    "chatgpt.minecraft-font": { "latest": "1.0.0" }
+  },
+  "plugins": {
+    "chatgpt.minecraft-font": {
+      "versions": {
+        "1.0.0": {
+          "manifest": {
+            "format": 1,
+            "id": "chatgpt.minecraft-font",
+            "name": "Minecraft Font",
+            "description": "Minecraft font",
+            "author": "ChatGPT",
+            "version": "1.0.0",
+            "dependencies": {
+              "valenced.api": { "version": ">=1 <2" },
+              "discord": { "version": "*" },
+              "valenced.api.themes": { "version": "*" }
+            },
+            "dist": { "script": "index.js" }
+          },
+          "zip": "https://githubusercontent.com"
+        }
+      }
+    }
+  }
+}
